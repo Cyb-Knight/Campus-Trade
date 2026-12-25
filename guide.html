@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn how to use Campus Trade step by step.">
+  <title>How to Use - Campus Trade</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    .guide-section {
+      padding: 60px 20px;
+      min-height: calc(100vh - 64px - 200px); /* Adjust based on navbar and footer */
+    }
+    .guide-header {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+    .guide-header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 16px;
+    }
+    .guide-header p {
+      font-size: 1.1rem;
+      color: var(--text-secondary);
+      max-width: 600px;
+      margin: 0 auto;
+    }
+    .guide-steps {
+      max-width: 800px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+    }
+    .guide-step {
+      display: flex;
+      gap: 24px;
+      background: var(--bg-card);
+      padding: 32px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.3s var(--transition), box-shadow 0.3s var(--transition);
+    }
+    .guide-step:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-hover);
+    }
+    .guide-step-number {
+      width: 48px;
+      height: 48px;
+      flex-shrink: 0;
+      border-radius: 50%;
+      background: var(--accent);
+      color: var(--accent-text);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Sora', sans-serif;
+      font-weight: 800;
+      font-size: 1.25rem;
+    }
+    .guide-step-content h3 {
+      font-size: 1.5rem;
+      margin-bottom: 12px;
+      font-family: 'Sora', sans-serif;
+    }
+    .guide-step-content p {
+      color: var(--text-secondary);
+      line-height: 1.6;
+      margin-bottom: 16px;
+    }
+    .guide-step-content ul {
+      margin-left: 20px;
+      color: var(--text-secondary);
+      line-height: 1.6;
+    }
+    .guide-step-content li {
+      margin-bottom: 8px;
+    }
+    
+    @media (max-width: 600px) {
+      .guide-step {
+        flex-direction: column;
+        padding: 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="navbar-brand">Campus<span class="brand-accent">Trade</span></a>
+      <div class="navbar-nav">
+        <a href="index.html">Home</a>
+        <a href="marketplace.html">Marketplace</a>
+      </div>
+      <div class="navbar-actions">
+        <!-- Injected via JS -->
+      </div>
+    </div>
+  </nav>
+
+  <!-- Guide Content -->
+  <main class="guide-section">
+    <div class="container">
+      <div class="guide-header animate-in">
+        <h1>How to Use CampusTrade</h1>
+        <p>A complete step-by-step guide to buying, selling, and exchanging items on your campus safely and easily.</p>
+      </div>
+
+      <div class="guide-steps">
+        
+        <div class="guide-step animate-in stagger-1">
+          <div class="guide-step-number">1</div>
+          <div class="guide-step-content">
+            <h3>Create an Account</h3>
+            <p>Start by registering on the platform. It only takes a minute!</p>
+            <ul>
+              <li>Click <strong>Sign Up</strong> in the top right corner.</li>
+              <li>Fill in your details (name, university email, phone number).</li>
+              <li>Once registered, you can access your profile to track your listings and favorite items.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="guide-step animate-in stagger-2">
+          <div class="guide-step-number">2</div>
+          <div class="guide-step-content">
+            <h3>List Your Item for Sale</h3>
+            <p>Got something you no longer need? Turn it into cash or trade it with a fellow student.</p>
+            <ul>
+              <li>Go to the <strong>Marketplace</strong> and click the <strong>Add Listing</strong> button.</li>
+              <li>Upload clear, well-lit photos of your item (up to 5 photos).</li>
+              <li>Provide a catchy title, a detailed description, and set a fair price.</li>
+              <li>Don't forget to include your preferred contact method (e.g., Telegram username or phone number).</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="guide-step animate-in stagger-3">
+          <div class="guide-step-number">3</div>
+          <div class="guide-step-content">
+            <h3>Find and Connect</h3>
+            <p>Looking for a textbook, a dorm lamp, or a hoodie? We've got you covered.</p>
+            <ul>
+              <li>Use the search bar and category filters on the <strong>Marketplace</strong> page to find exactly what you need.</li>
+              <li>Click on an item to open the <strong>Quick View</strong>. From there, you can read the description and view fullscreen photos.</li>
+              <li>Save items for later by clicking the heart icon.</li>
+              <li>When you're ready to buy, use the <strong>Contact Information</strong> provided in the listing to message the seller directly via Telegram, WhatsApp, or SMS.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="guide-step animate-in stagger-4">
+          <div class="guide-step-number">4</div>
+          <div class="guide-step-content">
+            <h3>Meet Up & Exchange</h3>
+            <p>CampusTrade connects you locally, so there's no need for shipping fees or long wait times.</p>
+            <ul>
+              <li>Agree on a secure, public meeting spot on campus (like the library cafe or student union building).</li>
+              <li>Inspect the item in person to make sure it matches the description.</li>
+              <li>Pay in cash or use a quick mobile transfer (like Venmo, Zelle, or Kaspi).</li>
+              <li>Once the deal is done, the seller can simply delete the listing from their profile!</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+      
+      <div style="text-align: center; margin-top: 60px;" class="animate-in stagger-5">
+        <a href="marketplace.html" class="btn btn-primary btn-lg">Start Exploring the Marketplace</a>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="brand">Campus<span class="brand-accent">Trade</span></div>
+      <p>The student marketplace. Trade smart, meet local.</p>
+    </div>
+  </footer>
+
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-firestore.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-auth.js"></script>
+  
+  
+  <script src="js/firebase-config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
